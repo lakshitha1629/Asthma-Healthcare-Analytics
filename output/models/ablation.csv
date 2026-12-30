@@ -1,0 +1,5 @@
+FactorRemoved,MeanAUC
+None,0.695450763878384
+family_history_flag,0.676168507033732
+smoking_status,0.666717507857275
+distance_band,0.63553967293568
